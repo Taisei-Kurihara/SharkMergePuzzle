@@ -1,0 +1,32 @@
+root = true
+
+# 全ファイル共通
+[*]
+charset = utf-8
+end_of_line = crlf
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# C# (Unity は UTF-8 BOM が標準)
+[*.cs]
+charset = utf-8-bom
+indent_style = space
+indent_size = 4
+
+# JSON / YAML
+[*.{json,yaml,yml}]
+charset = utf-8
+indent_style = space
+indent_size = 2
+
+# シェーダー
+[*.{shader,hlsl,glsl,cginc}]
+charset = utf-8
+indent_style = space
+indent_size = 4
+
+# XML 系
+[*.{xml,asmdef,asmref}]
+charset = utf-8
+indent_style = space
+indent_size = 2

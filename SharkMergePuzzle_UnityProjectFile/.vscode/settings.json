@@ -1,0 +1,13 @@
+{
+  "files.encoding": "utf8bom",
+  "files.autoGuessEncoding": false,
+  "[cs]": {
+    "files.encoding": "utf8bom"
+  },
+  "[json]": {
+    "files.encoding": "utf8"
+  },
+  "[shader]": {
+    "files.encoding": "utf8"
+  }
+}
